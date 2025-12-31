@@ -1,7 +1,0 @@
-[project]
-name = "oye"
-version = "0.1.0"
-description = "A voice-to-text utility that lets you dictate into any application system-wide."
-readme = "README.md"
-requires-python = ">=3.13"
-dependencies = []
